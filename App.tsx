@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { Match } from './types';
 import { fetchLiveMatches, fetchAllTodayFixtures, fetchNextLeagueFixtures } from './services/footballApi';
@@ -136,7 +135,7 @@ const App: React.FC = () => {
             </div>
             <div>
               <h1 className="text-xl font-serif font-bold tracking-tight">C-Score</h1>
-              <p className="text-[10px] text-blue-500 font-bold uppercase tracking-[0.2em] leading-none">Intelligence. Alerts. LIVE.</p>
+              <p className="text-[10px] text-blue-500 font-bold uppercase tracking-[0.2em] leading-none">Scores. Alerts. LIVE.</p>
             </div>
           </div>
           <div className="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-400">
@@ -145,7 +144,7 @@ const App: React.FC = () => {
               className="px-4 py-2 rounded-lg bg-blue-900/20 text-blue-400 hover:bg-blue-900/40 transition-all flex items-center gap-2 border border-blue-500/20"
             >
               <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6a1 1 0 011-1h2z" /></svg>
-              Conference Center
+              Live Match Center
             </button>
           </div>
         </div>
@@ -158,7 +157,7 @@ const App: React.FC = () => {
             <div className="flex items-center gap-6">
               <div className="flex flex-col">
                 <div className="text-2xl font-serif font-black text-white tracking-tighter">C-SCORE <span className="text-blue-500">CONFERENCE</span></div>
-                <div className="text-[10px] text-slate-500 font-bold uppercase tracking-widest">Multi-League Intelligence Stream</div>
+                <div className="text-[10px] text-slate-500 font-bold uppercase tracking-widest">Multi-League Real-Time Stream</div>
               </div>
               
               <div className="h-10 w-px bg-white/10 hidden lg:block" />
@@ -227,12 +226,12 @@ const App: React.FC = () => {
           <header className="mb-12 relative">
               <div className="absolute -top-20 -left-20 w-64 h-64 bg-blue-600/5 rounded-full blur-[100px] pointer-events-none" />
               <h2 className="text-4xl md:text-5xl font-serif font-bold mb-4 text-white">
-                {activeLeagueId ? `${selectedLeague?.name}` : 'C-Score Intelligence'}
+                {activeLeagueId ? `${selectedLeague?.name}` : 'C-Score Live'}
               </h2>
               <p className="text-slate-500 max-w-2xl text-lg leading-relaxed">
                 {activeLeagueId 
                   ? `Forthcoming fixtures and recent results from ${selectedLeague?.name}.` 
-                  : `Real-time football intelligence for today's global elite fixtures.`}
+                  : `Real-time football scores for today's global elite fixtures.`}
               </p>
           </header>
 
@@ -320,11 +319,11 @@ const App: React.FC = () => {
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-12">
             <div className="text-center md:text-left">
                 <div className="text-3xl font-serif font-black mb-2 text-white tracking-tighter">C-SCORE</div>
-                <p className="text-slate-500 text-sm max-w-xs font-medium">Advanced Global Sports Intelligence Engine. Distributed under premium protocol.</p>
+                <p className="text-slate-500 text-sm max-w-xs font-medium">Advanced Global Sports Protocol. Distributed under premium license.</p>
             </div>
             <div className="flex flex-col items-center md:items-end gap-3">
                 <span className="text-[10px] font-black text-blue-900 uppercase tracking-[0.5em] px-4 py-1 border border-blue-900/30 rounded-full">Precision • Global • Elite</span>
-                <p className="text-[10px] text-slate-600 text-center md:text-right font-bold uppercase tracking-widest">CDR &copy; 2024 • All Intelligence Reserved</p>
+                <p className="text-[10px] text-slate-600 text-center md:text-right font-bold uppercase tracking-widest">CDR &copy; 2024 • All Rights Reserved</p>
             </div>
         </div>
       </footer>
